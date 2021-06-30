@@ -1,4 +1,4 @@
-# Welcome to the eye_facilities wiki!
+# Physical access to eye care facilities
 
 Measuring the accessibility of eye care in a country via density and distribution of eye health infrastructure was included in the Lancet Global Health Commission on Global Eye Health as one of seven ‘core’ eye health indicators. Footnote described an option to develop this further with GIS analysis.
 
